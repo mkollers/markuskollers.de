@@ -23,5 +23,5 @@ solution: >-
 result: >-
   Pünktlich zur Kommunalwahl online und offen für alle. Ein Projekt aus der Nachbarschaft, das lokale
   Politik ein Stück zugänglicher gemacht hat.
-order: 3
+order: 4
 ---
