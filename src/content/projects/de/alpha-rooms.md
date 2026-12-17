@@ -26,5 +26,5 @@ solution: >-
 result: >-
   Seit Mitte 2026 in Produktion. Solo gebaut mit Agentic Engineering, in der Zeit, für die es früher
   ein ganzes Team gebraucht hat.
-order: 1
+order: 3
 ---

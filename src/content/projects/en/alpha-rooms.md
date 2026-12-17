@@ -26,5 +26,5 @@ solution: >-
 result: >-
   In production since mid-2026. Built solo with agentic engineering, in the time it used to take a whole
   team.
-order: 1
+order: 3
 ---

@@ -25,5 +25,5 @@ solution: >-
 result: >-
   Around 180 sources and several thousand upcoming dates from across Germany, on a single server. Every
   date links straight to the organiser.
-order: 3
+order: 1
 ---

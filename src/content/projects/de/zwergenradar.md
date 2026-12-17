@@ -25,5 +25,5 @@ solution: >-
 result: >-
   Rund 180 Quellen und mehrere tausend kommende Termine aus ganz Deutschland, auf einem einzigen Server.
   Jeder Termin verlinkt direkt zum Veranstalter.
-order: 3
+order: 1
 ---
